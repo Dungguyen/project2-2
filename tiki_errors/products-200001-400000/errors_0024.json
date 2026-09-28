@@ -1,0 +1,2083 @@
+[
+  {
+    "id": "207400200",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/207400200"
+  },
+  {
+    "id": "159956924",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/159956924"
+  },
+  {
+    "id": "110293874",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110293874"
+  },
+  {
+    "id": "177965755",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/177965755"
+  },
+  {
+    "id": "165684780",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165684780"
+  },
+  {
+    "id": "196563888",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/196563888"
+  },
+  {
+    "id": "115260122",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/115260122"
+  },
+  {
+    "id": "159696132",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/159696132"
+  },
+  {
+    "id": "149658085",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/149658085"
+  },
+  {
+    "id": "106974719",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/106974719"
+  },
+  {
+    "id": "170023942",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/170023942"
+  },
+  {
+    "id": "157214484",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157214484"
+  },
+  {
+    "id": "176447603",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/176447603"
+  },
+  {
+    "id": "172339864",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/172339864"
+  },
+  {
+    "id": "175718513",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/175718513"
+  },
+  {
+    "id": "157506191",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157506191"
+  },
+  {
+    "id": "170988657",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/170988657"
+  },
+  {
+    "id": "95404907",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/95404907"
+  },
+  {
+    "id": "164848935",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/164848935"
+  },
+  {
+    "id": "97838800",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/97838800"
+  },
+  {
+    "id": "161035705",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/161035705"
+  },
+  {
+    "id": "199144204",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/199144204"
+  },
+  {
+    "id": "155109618",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/155109618"
+  },
+  {
+    "id": "171468874",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/171468874"
+  },
+  {
+    "id": "155139490",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/155139490"
+  },
+  {
+    "id": "151574493",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/151574493"
+  },
+  {
+    "id": "171211618",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/171211618"
+  },
+  {
+    "id": "190632420",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/190632420"
+  },
+  {
+    "id": "151922810",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/151922810"
+  },
+  {
+    "id": "153639537",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153639537"
+  },
+  {
+    "id": "215900714",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/215900714"
+  },
+  {
+    "id": "103690879",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/103690879"
+  },
+  {
+    "id": "162471189",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/162471189"
+  },
+  {
+    "id": "182123247",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/182123247"
+  },
+  {
+    "id": "172454868",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/172454868"
+  },
+  {
+    "id": "172124000",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/172124000"
+  },
+  {
+    "id": "116842805",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/116842805"
+  },
+  {
+    "id": "115258396",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/115258396"
+  },
+  {
+    "id": "168076642",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/168076642"
+  },
+  {
+    "id": "155140435",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/155140435"
+  },
+  {
+    "id": "117235767",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/117235767"
+  },
+  {
+    "id": "157501688",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157501688"
+  },
+  {
+    "id": "137354233",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/137354233"
+  },
+  {
+    "id": "158006048",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/158006048"
+  },
+  {
+    "id": "144197778",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/144197778"
+  },
+  {
+    "id": "253362018",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/253362018"
+  },
+  {
+    "id": "110331189",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110331189"
+  },
+  {
+    "id": "154406145",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/154406145"
+  },
+  {
+    "id": "114252230",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/114252230"
+  },
+  {
+    "id": "144446205",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/144446205"
+  },
+  {
+    "id": "157256063",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157256063"
+  },
+  {
+    "id": "117236282",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/117236282"
+  },
+  {
+    "id": "153639549",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153639549"
+  },
+  {
+    "id": "184691650",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/184691650"
+  },
+  {
+    "id": "54977249",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/54977249"
+  },
+  {
+    "id": "179771927",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/179771927"
+  },
+  {
+    "id": "141127069",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/141127069"
+  },
+  {
+    "id": "110359806",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110359806"
+  },
+  {
+    "id": "196797376",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/196797376"
+  },
+  {
+    "id": "172454804",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/172454804"
+  },
+  {
+    "id": "144616198",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/144616198"
+  },
+  {
+    "id": "83479147",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/83479147"
+  },
+  {
+    "id": "168982225",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/168982225"
+  },
+  {
+    "id": "159676181",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/159676181"
+  },
+  {
+    "id": "154174504",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/154174504"
+  },
+  {
+    "id": "138617622",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/138617622"
+  },
+  {
+    "id": "14884768",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/14884768"
+  },
+  {
+    "id": "59305673",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/59305673"
+  },
+  {
+    "id": "193316298",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/193316298"
+  },
+  {
+    "id": "158153306",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/158153306"
+  },
+  {
+    "id": "119790769",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/119790769"
+  },
+  {
+    "id": "165636889",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165636889"
+  },
+  {
+    "id": "149758463",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/149758463"
+  },
+  {
+    "id": "118895369",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/118895369"
+  },
+  {
+    "id": "142791568",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/142791568"
+  },
+  {
+    "id": "169930559",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/169930559"
+  },
+  {
+    "id": "90799083",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/90799083"
+  },
+  {
+    "id": "97827054",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/97827054"
+  },
+  {
+    "id": "149758680",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/149758680"
+  },
+  {
+    "id": "149758713",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/149758713"
+  },
+  {
+    "id": "193206230",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/193206230"
+  },
+  {
+    "id": "144616342",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/144616342"
+  },
+  {
+    "id": "113712663",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/113712663"
+  },
+  {
+    "id": "173116070",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/173116070"
+  },
+  {
+    "id": "117968394",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/117968394"
+  },
+  {
+    "id": "83478699",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/83478699"
+  },
+  {
+    "id": "135644947",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/135644947"
+  },
+  {
+    "id": "154170860",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/154170860"
+  },
+  {
+    "id": "161983650",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/161983650"
+  },
+  {
+    "id": "10153989",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/10153989"
+  },
+  {
+    "id": "142624280",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/142624280"
+  },
+  {
+    "id": "180749286",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/180749286"
+  },
+  {
+    "id": "154283502",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/154283502"
+  },
+  {
+    "id": "139289226",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/139289226"
+  },
+  {
+    "id": "66573033",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/66573033"
+  },
+  {
+    "id": "161860983",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/161860983"
+  },
+  {
+    "id": "102778711",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/102778711"
+  },
+  {
+    "id": "165119014",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165119014"
+  },
+  {
+    "id": "97646648",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/97646648"
+  },
+  {
+    "id": "135037241",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/135037241"
+  },
+  {
+    "id": "153639602",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153639602"
+  },
+  {
+    "id": "165684587",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165684587"
+  },
+  {
+    "id": "179916059",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/179916059"
+  },
+  {
+    "id": "149941343",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/149941343"
+  },
+  {
+    "id": "173234423",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/173234423"
+  },
+  {
+    "id": "153760880",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153760880"
+  },
+  {
+    "id": "110369537",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110369537"
+  },
+  {
+    "id": "80869669",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/80869669"
+  },
+  {
+    "id": "160761279",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/160761279"
+  },
+  {
+    "id": "182707262",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/182707262"
+  },
+  {
+    "id": "171212321",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/171212321"
+  },
+  {
+    "id": "248360272",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/248360272"
+  },
+  {
+    "id": "177943964",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/177943964"
+  },
+  {
+    "id": "83479042",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/83479042"
+  },
+  {
+    "id": "193596933",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/193596933"
+  },
+  {
+    "id": "165684621",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165684621"
+  },
+  {
+    "id": "125339973",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/125339973"
+  },
+  {
+    "id": "110295139",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110295139"
+  },
+  {
+    "id": "165991959",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165991959"
+  },
+  {
+    "id": "133947731",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/133947731"
+  },
+  {
+    "id": "177966802",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/177966802"
+  },
+  {
+    "id": "155443660",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/155443660"
+  },
+  {
+    "id": "162588829",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/162588829"
+  },
+  {
+    "id": "163899784",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/163899784"
+  },
+  {
+    "id": "83479288",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/83479288"
+  },
+  {
+    "id": "179941576",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/179941576"
+  },
+  {
+    "id": "115260903",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/115260903"
+  },
+  {
+    "id": "92983609",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/92983609"
+  },
+  {
+    "id": "160291651",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/160291651"
+  },
+  {
+    "id": "149453273",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/149453273"
+  },
+  {
+    "id": "180847791",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/180847791"
+  },
+  {
+    "id": "137198571",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/137198571"
+  },
+  {
+    "id": "190702239",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/190702239"
+  },
+  {
+    "id": "154405855",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/154405855"
+  },
+  {
+    "id": "149342355",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/149342355"
+  },
+  {
+    "id": "157507569",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157507569"
+  },
+  {
+    "id": "171059778",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/171059778"
+  },
+  {
+    "id": "106976585",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/106976585"
+  },
+  {
+    "id": "187892335",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/187892335"
+  },
+  {
+    "id": "110359713",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110359713"
+  },
+  {
+    "id": "145089013",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/145089013"
+  },
+  {
+    "id": "160761988",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/160761988"
+  },
+  {
+    "id": "167653247",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/167653247"
+  },
+  {
+    "id": "157256179",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157256179"
+  },
+  {
+    "id": "157255767",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157255767"
+  },
+  {
+    "id": "137363983",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/137363983"
+  },
+  {
+    "id": "153639492",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153639492"
+  },
+  {
+    "id": "153639523",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153639523"
+  },
+  {
+    "id": "155140496",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/155140496"
+  },
+  {
+    "id": "172452826",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/172452826"
+  },
+  {
+    "id": "155466606",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/155466606"
+  },
+  {
+    "id": "147021306",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/147021306"
+  },
+  {
+    "id": "79326668",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/79326668"
+  },
+  {
+    "id": "160841692",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/160841692"
+  },
+  {
+    "id": "168072238",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/168072238"
+  },
+  {
+    "id": "179777370",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/179777370"
+  },
+  {
+    "id": "165641962",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165641962"
+  },
+  {
+    "id": "31267047",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/31267047"
+  },
+  {
+    "id": "137358844",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/137358844"
+  },
+  {
+    "id": "97837159",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/97837159"
+  },
+  {
+    "id": "171101631",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/171101631"
+  },
+  {
+    "id": "163900738",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/163900738"
+  },
+  {
+    "id": "110359039",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110359039"
+  },
+  {
+    "id": "252645281",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/252645281"
+  },
+  {
+    "id": "135518532",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/135518532"
+  },
+  {
+    "id": "149758543",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/149758543"
+  },
+  {
+    "id": "109968329",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/109968329"
+  },
+  {
+    "id": "117967152",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/117967152"
+  },
+  {
+    "id": "144763504",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/144763504"
+  },
+  {
+    "id": "149365926",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/149365926"
+  },
+  {
+    "id": "89943285",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/89943285"
+  },
+  {
+    "id": "109975656",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/109975656"
+  },
+  {
+    "id": "165639512",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165639512"
+  },
+  {
+    "id": "205894162",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/205894162"
+  },
+  {
+    "id": "155156207",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/155156207"
+  },
+  {
+    "id": "110328752",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110328752"
+  },
+  {
+    "id": "165119219",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165119219"
+  },
+  {
+    "id": "151502306",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/151502306"
+  },
+  {
+    "id": "168231367",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/168231367"
+  },
+  {
+    "id": "153761004",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153761004"
+  },
+  {
+    "id": "153046512",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153046512"
+  },
+  {
+    "id": "176652098",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/176652098"
+  },
+  {
+    "id": "124275250",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/124275250"
+  },
+  {
+    "id": "180320698",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/180320698"
+  },
+  {
+    "id": "154406146",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/154406146"
+  },
+  {
+    "id": "113130612",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/113130612"
+  },
+  {
+    "id": "165641831",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165641831"
+  },
+  {
+    "id": "110371965",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110371965"
+  },
+  {
+    "id": "163900027",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/163900027"
+  },
+  {
+    "id": "115255144",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/115255144"
+  },
+  {
+    "id": "155135895",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/155135895"
+  },
+  {
+    "id": "129918842",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/129918842"
+  },
+  {
+    "id": "180325875",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/180325875"
+  },
+  {
+    "id": "143887585",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/143887585"
+  },
+  {
+    "id": "89932791",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/89932791"
+  },
+  {
+    "id": "157031385",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157031385"
+  },
+  {
+    "id": "131027782",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/131027782"
+  },
+  {
+    "id": "162527872",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/162527872"
+  },
+  {
+    "id": "203285660",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/203285660"
+  },
+  {
+    "id": "164932905",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/164932905"
+  },
+  {
+    "id": "101435131",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/101435131"
+  },
+  {
+    "id": "113753269",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/113753269"
+  },
+  {
+    "id": "163899926",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/163899926"
+  },
+  {
+    "id": "149093913",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/149093913"
+  },
+  {
+    "id": "85390325",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/85390325"
+  },
+  {
+    "id": "91849160",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/91849160"
+  },
+  {
+    "id": "157060567",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157060567"
+  },
+  {
+    "id": "160096628",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/160096628"
+  },
+  {
+    "id": "115869598",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/115869598"
+  },
+  {
+    "id": "169930879",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/169930879"
+  },
+  {
+    "id": "144616177",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/144616177"
+  },
+  {
+    "id": "154174585",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/154174585"
+  },
+  {
+    "id": "163899711",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/163899711"
+  },
+  {
+    "id": "113127767",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/113127767"
+  },
+  {
+    "id": "167676765",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/167676765"
+  },
+  {
+    "id": "135719698",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/135719698"
+  },
+  {
+    "id": "172453251",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/172453251"
+  },
+  {
+    "id": "197332428",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/197332428"
+  },
+  {
+    "id": "157501633",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157501633"
+  },
+  {
+    "id": "135719466",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/135719466"
+  },
+  {
+    "id": "200676564",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/200676564"
+  },
+  {
+    "id": "194311197",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/194311197"
+  },
+  {
+    "id": "195774002",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/195774002"
+  },
+  {
+    "id": "80876779",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/80876779"
+  },
+  {
+    "id": "243099811",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/243099811"
+  },
+  {
+    "id": "114434440",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/114434440"
+  },
+  {
+    "id": "217639723",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/217639723"
+  },
+  {
+    "id": "121443419",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/121443419"
+  },
+  {
+    "id": "161979148",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/161979148"
+  },
+  {
+    "id": "116729977",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/116729977"
+  },
+  {
+    "id": "154529190",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/154529190"
+  },
+  {
+    "id": "212562139",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/212562139"
+  },
+  {
+    "id": "86962131",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/86962131"
+  },
+  {
+    "id": "192449965",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/192449965"
+  },
+  {
+    "id": "113908165",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/113908165"
+  },
+  {
+    "id": "147021833",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/147021833"
+  },
+  {
+    "id": "157426335",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157426335"
+  },
+  {
+    "id": "129137571",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/129137571"
+  },
+  {
+    "id": "110329046",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110329046"
+  },
+  {
+    "id": "155141068",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/155141068"
+  },
+  {
+    "id": "176293549",
+    "status": "invalid_json",
+    "reason": "Response status 200 nhưng body không phải JSON",
+    "content_type": "text/html",
+    "body_preview": "<html>\n\t<head>\n\t\t<meta charset=\"UTF-8\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n\t\t<style>* { box-sizing: border-box; } html, body { height: 100%; } body { margin: 0; background: #fff; color: #0c0d0e; font-family: -apple-system, BlinkMacSystemFont, \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", Arial, sans-serif; } .page { min-height: 100vh; padding: min(300px, 22vh) 20px 40px; display: flex; flex-direction: column; align-items: center; } .card { width: 4",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/176293549"
+  },
+  {
+    "id": "89947369",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/89947369"
+  },
+  {
+    "id": "157505551",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157505551"
+  },
+  {
+    "id": "165639627",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165639627"
+  },
+  {
+    "id": "153761039",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153761039"
+  },
+  {
+    "id": "208187960",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/208187960"
+  },
+  {
+    "id": "165684692",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165684692"
+  },
+  {
+    "id": "142392413",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/142392413"
+  },
+  {
+    "id": "113138097",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/113138097"
+  },
+  {
+    "id": "157256191",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157256191"
+  },
+  {
+    "id": "115523056",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/115523056"
+  },
+  {
+    "id": "157508107",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157508107"
+  },
+  {
+    "id": "157214548",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157214548"
+  },
+  {
+    "id": "157214587",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157214587"
+  },
+  {
+    "id": "154446326",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/154446326"
+  },
+  {
+    "id": "165637063",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165637063"
+  },
+  {
+    "id": "180923365",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/180923365"
+  },
+  {
+    "id": "216402691",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/216402691"
+  },
+  {
+    "id": "15449312",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/15449312"
+  },
+  {
+    "id": "176293962",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/176293962"
+  },
+  {
+    "id": "157507899",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157507899"
+  },
+  {
+    "id": "129749806",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/129749806"
+  },
+  {
+    "id": "110358560",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/110358560"
+  },
+  {
+    "id": "153760945",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153760945"
+  },
+  {
+    "id": "154406567",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/154406567"
+  },
+  {
+    "id": "153760901",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/153760901"
+  },
+  {
+    "id": "97840047",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/97840047"
+  },
+  {
+    "id": "180749343",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/180749343"
+  },
+  {
+    "id": "192449968",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/192449968"
+  },
+  {
+    "id": "113132902",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/113132902"
+  },
+  {
+    "id": "161923133",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/161923133"
+  },
+  {
+    "id": "157434049",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/157434049"
+  },
+  {
+    "id": "165642209",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165642209"
+  },
+  {
+    "id": "168982675",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/168982675"
+  },
+  {
+    "id": "96320121",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/96320121"
+  },
+  {
+    "id": "115261030",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/115261030"
+  },
+  {
+    "id": "160762110",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/160762110"
+  },
+  {
+    "id": "135076757",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/135076757"
+  },
+  {
+    "id": "161256091",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/161256091"
+  },
+  {
+    "id": "152745331",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/152745331"
+  },
+  {
+    "id": "171212548",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/171212548"
+  },
+  {
+    "id": "158783462",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/158783462"
+  },
+  {
+    "id": "138505259",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/138505259"
+  },
+  {
+    "id": "199102618",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/199102618"
+  },
+  {
+    "id": "164015897",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/164015897"
+  },
+  {
+    "id": "182449252",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/182449252"
+  },
+  {
+    "id": "165684526",
+    "status": 404,
+    "reason": "Product not found",
+    "content_type": "application/json; charset=utf-8",
+    "url": "https://api.tiki.vn/product-detail/api/v1/products/165684526"
+  }
+]
